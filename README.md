@@ -1,5 +1,3 @@
-### 📊 GitHub stats
-
 <p align="center">
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=laouadismail333&theme=github_dark"/>
   <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=laouadismail333&theme=github_dark"/>
